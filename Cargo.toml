@@ -22,7 +22,7 @@ objc2-app-kit = { version = "0.3", features = ["NSSpellChecker"] }
 # version already in the lock (via gpui). Needs COM initialized on the calling
 # thread — the gpui host does that for the UI thread.
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Globalization",
     "Win32_System_Com",
     "Win32_Foundation",
